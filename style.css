@@ -971,3 +971,169 @@ h1, h2, h3, h4, h5, h6,
     padding: 3.5rem 0;
   }
 }
+
+/* =========================================================
+   11. WHY CHOOSE US SECTION
+   Clean white background with image & 4 feature highlights
+========================================================== */
+.why-section {
+  background-color: var(--bg-white);
+  padding: 5.5rem 0;
+  border-top: 1px solid #F1F5F9;
+}
+
+/* Left Side: Image & Subtle Decorative Shapes */
+.why-visual {
+  position: relative;
+  padding: 1.5rem 1.25rem;
+}
+
+.why-deco-blob {
+  position: absolute;
+  width: 80%;
+  height: 80%;
+  top: -8px;
+  left: -8px;
+  border-radius: 42% 58% 62% 38% / 48% 42% 58% 52%;
+  background: linear-gradient(135deg, rgba(79, 70, 229, 0.14), rgba(124, 58, 237, 0.14));
+  z-index: 0;
+  pointer-events: none;
+}
+
+.why-deco-dots {
+  position: absolute;
+  width: 112px;
+  height: 112px;
+  bottom: -10px;
+  right: -4px;
+  background-image: radial-gradient(rgba(124, 58, 237, 0.34) 2px, transparent 2px);
+  background-size: 16px 16px;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.why-deco-ring {
+  position: absolute;
+  width: 64px;
+  height: 64px;
+  bottom: 18px;
+  left: -6px;
+  border-radius: 16px;
+  border: 2px solid rgba(79, 70, 229, 0.24);
+  transform: rotate(-14deg);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.why-image-card {
+  position: relative;
+  z-index: 2;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 6px solid #FFFFFF;
+  background-color: var(--bg-white);
+  box-shadow: 0 22px 54px rgba(15, 23, 42, 0.12);
+}
+
+.why-image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.why-image-card:hover .why-image {
+  transform: scale(1.03);
+}
+
+/* Right Side: Description & 4 Feature Items */
+.why-content {
+  padding-left: 1rem;
+}
+
+.why-description {
+  font-size: 1.03rem;
+  line-height: 1.78;
+  color: var(--text-muted);
+}
+
+.why-feature-item {
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  padding: 1.25rem;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.why-feature-item:hover {
+  transform: translateY(-4px);
+  border-color: rgba(79, 70, 229, 0.28);
+  box-shadow: 0 14px 32px rgba(79, 70, 229, 0.1);
+}
+
+.why-feature-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  transition: transform 0.25s ease;
+}
+
+.why-feature-item:hover .why-feature-icon {
+  transform: scale(1.08);
+}
+
+.why-feature-title {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.why-feature-text {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+/* Why Choose Us Responsive Adjustments */
+@media (max-width: 991.98px) {
+  .why-section {
+    padding: 4.5rem 0;
+  }
+
+  .why-content {
+    padding-left: 0;
+  }
+
+  .why-visual {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 1.25rem 0.75rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .why-section {
+    padding: 3.5rem 0;
+  }
+
+  .why-visual {
+    padding: 0;
+  }
+
+  .why-deco-blob,
+  .why-deco-dots,
+  .why-deco-ring {
+    display: none;
+  }
+
+  .why-image-card {
+    border-width: 4px;
+    border-radius: 18px;
+  }
+}
