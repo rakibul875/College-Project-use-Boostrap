@@ -801,3 +801,173 @@ h1, h2, h3, h4, h5, h6,
     font-size: 0.7rem;
   }
 }
+
+/* =========================================================
+   10. SERVICES SECTION
+   Light background with 6 clean, equal-height white cards
+========================================================== */
+.services-section {
+  background-color: var(--bg-light);
+  padding: 5.5rem 0;
+  border-top: 1px solid #E2E8F0;
+}
+
+/* Reusable Centered Section Heading */
+.section-header {
+  max-width: 620px;
+}
+
+.section-badge {
+  background-color: rgba(79, 70, 229, 0.08);
+  border: 1px solid rgba(79, 70, 229, 0.18);
+  color: var(--primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 0.45rem 0.95rem;
+  border-radius: 999px;
+}
+
+.section-title {
+  font-size: clamp(1.9rem, 3.4vw, 2.75rem);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  color: var(--text-dark);
+}
+
+.section-subtitle {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: var(--text-muted);
+}
+
+/* Service Card Styling */
+.service-card {
+  position: relative;
+  background-color: var(--bg-white);
+  border-radius: 20px;
+  border: 1px solid rgba(226, 232, 240, 0.85) !important;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* Subtle gradient accent line along the top on hover */
+.service-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--gradient-brand);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(79, 70, 229, 0.28) !important;
+  box-shadow: 0 20px 44px rgba(79, 70, 229, 0.12);
+}
+
+.service-card:hover::before {
+  transform: scaleX(1);
+}
+
+/* Service Icon Boxes with Different Soft Colors */
+.service-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover .service-icon {
+  transform: scale(1.08);
+}
+
+.icon-soft-indigo {
+  background-color: #EEF2FF;
+  color: #4F46E5;
+}
+
+.icon-soft-purple {
+  background-color: #F3E8FF;
+  color: #7C3AED;
+}
+
+.icon-soft-blue {
+  background-color: #E0F2FE;
+  color: #0284C7;
+}
+
+.icon-soft-rose {
+  background-color: #FFE4E6;
+  color: #E11D48;
+}
+
+.icon-soft-emerald {
+  background-color: #DCFCE7;
+  color: #16A34A;
+}
+
+.icon-soft-amber {
+  background-color: #FEF3C7;
+  color: #D97706;
+}
+
+.service-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.service-text {
+  font-size: 0.96rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+}
+
+/* Small Learn More Link */
+.service-link {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--primary);
+  text-decoration: none;
+  width: fit-content;
+  transition: color 0.25s ease;
+}
+
+.service-link i {
+  font-size: 0.9rem;
+  transition: transform 0.25s ease;
+}
+
+.service-link:hover {
+  color: var(--secondary);
+}
+
+.service-card:hover .service-link i,
+.service-link:hover i {
+  transform: translateX(5px);
+}
+
+/* Services Section Responsive Spacing */
+@media (max-width: 991.98px) {
+  .services-section {
+    padding: 4.5rem 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .services-section {
+    padding: 3.5rem 0;
+  }
+}
