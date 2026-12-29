@@ -1511,3 +1511,113 @@ h1, h2, h3, h4, h5, h6,
     padding: 3.5rem 0;
   }
 }
+
+/* =========================================================
+   15. CONTACT SECTION
+   Two-column layout with info cards & light gray static form
+========================================================== */
+.contact-section {
+  background-color: var(--bg-white);
+  padding: 5.5rem 0;
+  border-top: 1px solid #F1F5F9;
+}
+
+/* Left Side: Contact Information Cards */
+.contact-info-card {
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-light);
+  border-radius: 18px;
+  padding: 1.35rem 1.4rem;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.contact-info-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(79, 70, 229, 0.26);
+  box-shadow: 0 16px 34px rgba(79, 70, 229, 0.1);
+}
+
+.contact-info-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.contact-info-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.contact-info-value {
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  text-decoration: none;
+  word-break: break-word;
+  transition: color 0.2s ease;
+}
+
+a.contact-info-value:hover {
+  color: var(--primary);
+}
+
+/* Right Side: Light Gray Contact Form Card */
+.contact-form-card {
+  background-color: var(--bg-light);
+  border: 1px solid var(--border-light);
+  border-radius: 22px;
+  padding: 2.25rem;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.04);
+}
+
+.contact-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 0.45rem;
+}
+
+.contact-input {
+  background-color: var(--bg-white);
+  border: 1.5px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 0.78rem 1rem;
+  font-size: 0.96rem;
+  color: var(--text-dark);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-input::placeholder {
+  color: #94A3B8;
+}
+
+.contact-input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.12);
+}
+
+/* Contact Section Responsive Adjustments */
+@media (max-width: 991.98px) {
+  .contact-section {
+    padding: 4.5rem 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .contact-section {
+    padding: 3.5rem 0;
+  }
+
+  .contact-form-card {
+    padding: 1.5rem;
+  }
+}
