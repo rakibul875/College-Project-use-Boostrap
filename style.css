@@ -1137,3 +1137,149 @@ h1, h2, h3, h4, h5, h6,
     border-radius: 18px;
   }
 }
+
+/* =========================================================
+   12. WORK PROCESS SECTION
+   Soft blue/purple 4-step horizontal timeline
+========================================================== */
+.process-section {
+  background: linear-gradient(180deg, #F8FAFC 0%, #F3F4FF 100%);
+  padding: 5.5rem 0;
+  border-top: 1px solid #E2E8F0;
+}
+
+.process-wrapper {
+  padding-top: 0.75rem;
+}
+
+/* Horizontal connecting line between the 4 icon circles on desktop */
+.process-connector {
+  position: absolute;
+  top: 79px;
+  left: 12.5%;
+  right: 12.5%;
+  height: 2px;
+  background: repeating-linear-gradient(
+    90deg,
+    rgba(79, 70, 229, 0.35) 0,
+    rgba(79, 70, 229, 0.35) 8px,
+    transparent 8px,
+    transparent 16px
+  );
+  z-index: 0;
+}
+
+/* Individual Step Item */
+.process-step {
+  position: relative;
+  z-index: 1;
+  background-color: transparent;
+  border: 1px solid transparent;
+  border-radius: 20px;
+  padding: 1.75rem 1.25rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.process-step:hover {
+  transform: translateY(-6px);
+  background-color: rgba(255, 255, 255, 0.92);
+  border-color: rgba(79, 70, 229, 0.2);
+  box-shadow: 0 18px 40px rgba(79, 70, 229, 0.1);
+}
+
+/* Circular Icon Container + Number Badge */
+.process-icon-wrap {
+  position: relative;
+  width: 78px;
+  height: 78px;
+}
+
+.process-icon {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  border: 4px solid #FFFFFF;
+  box-shadow: 0 10px 24px rgba(79, 70, 229, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.process-step:hover .process-icon {
+  transform: scale(1.07);
+  box-shadow: 0 14px 30px rgba(79, 70, 229, 0.2);
+}
+
+.process-icon-indigo {
+  background-color: #EEF2FF;
+  color: #4F46E5;
+}
+
+.process-icon-purple {
+  background-color: #F3E8FF;
+  color: #7C3AED;
+}
+
+.process-icon-blue {
+  background-color: #E0F2FE;
+  color: #0284C7;
+}
+
+.process-icon-violet {
+  background-color: #EDE9FE;
+  color: #6D28D9;
+}
+
+.process-number {
+  position: absolute;
+  top: -4px;
+  right: -6px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--gradient-brand);
+  color: #FFFFFF;
+  font-family: var(--font-heading);
+  font-size: 0.72rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 4px 10px rgba(79, 70, 229, 0.3);
+}
+
+.process-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+
+.process-title {
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.process-text {
+  font-size: 0.94rem;
+  line-height: 1.68;
+  color: var(--text-muted);
+}
+
+/* Work Process Responsive Adjustments */
+@media (max-width: 991.98px) {
+  .process-section {
+    padding: 4.5rem 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .process-section {
+    padding: 3.5rem 0;
+  }
+}
